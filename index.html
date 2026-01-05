@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesha Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            background-color: rgb(0, 0, 33);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(14, 14, 99);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+        
+        nav ul li a:hover {
+            color: lavender;
+            font-size: 1.02rem;
+        }
+        
+        .left {
+            font-size: 1.5rem;
+        }
+        
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            margin: 120px 0;
+            align-items: center;
+        }
+        
+        .firstsection>div {
+            width: 30%;
+        }
+        
+        .leftsec {
+            font-size: 3rem;
+        }
+        
+        .rightsec img {
+            width: 80%;
+            margin: 50px 0;
+        }
+        
+        .purple {
+            color: blueviolet;
+        }
+        
+        #element {
+            color: blueviolet;
+        }
+        
+        .secondsec {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+        
+        main hr {
+            border: 0;
+            background: #9c97f1;
+            height: 1.2px;
+            margin: 60px 84px;
+        }
+        
+        .secondsec h1 {
+            font-size: 1.9rem;
+        }
+        
+        .textgrey {
+            color: grey;
+        }
+        
+        .secondsec .box {
+            background: white;
+            width: 77vw;
+            height: 2px;
+            margin: 56px 0;
+            display: flex;
+        }
+        
+        .secondsec .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 100px;
+        }
+        
+        .verticaltitle {
+            position: relative;
+            top: 75px;
+            width: 150px;
+            font-size: 14PX;
+        }
+        
+        .verticaldesc {
+            position: relative;
+            top: 86px;
+            color: grey;
+            width: 150px;
+            font-size: 9px;
+        }
+        
+        .imagetop {
+            width: 23px;
+            position: relative;
+            top: -32px;
+            left: -9px;
+        }
+        
+        footer {
+            background-color: #0e0e1a;
+        }
+        
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+        }
+        
+        .footer ul {
+            list-style: none;
+        }
+        
+        .footer>div {
+            width: 123px;
+        }
+        
+        .textcenter {
+            text-align: center;
+            color: grey;
+            padding: 12px 0;
+        }
+        
+        .leftsec .btn {
+            padding: 12px 0;
+            background: #1e2167;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        
+        .left .button {
+            padding: 50px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Ganesha's Portofolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsec">
+
+                Hii, My name is <span class="purple">Ganesha</span>
+                <div>and I am a passionate</div>
+
+                <span id="element"></span>
+                <div class="buttons">
+                    <button class="btn">Download Resume</button>
+                    <button class="btn">Visit Github</button>
+
+                </div>
+            </div>
+            <div class="rightsec">
+                <img src="image.png">
+            </div>
+        </section>
+        <hr>
+        <section class="secondsec">
+            <span class="textgrey">What I have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img class="imagetop" src="instagram.png">
+                    <div class="verticaltitle">
+                        HTML DEVELOPER (2010-2012)
+                    </div>
+                    <div class="verticaldesc">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad atque officiis, omnis alias possimus illum beatae asperiores temporibus. Iure veniam quo reprehenderit voluptas.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="imagetop" src="linkedin.png">
+                    <div class="verticaltitle">
+                        NODEJS DEVELOPER (2012-2014)
+                    </div>
+                    <div class="verticaldesc">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad atque officiis, omnis alias possimus illum beatae asperiores temporibus. Iure veniam quo reprehenderit voluptas.
+                    </div>
+                </div>
+
+                <div class="vertical">
+                    <img class="imagetop" src="youtube.png">
+                    <div class="verticaltitle">
+                        PYTHON DEVELOPER (2014-2017)
+                    </div>
+                    <div class="verticaldesc">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad atque officiis, omnis alias possimus illum beatae asperiores temporibus. Iure veniam quo reprehenderit voluptas.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="imagetop" src="facebook.png">
+                    <div class="verticaltitle">
+                        SQL DEVELOPER (2017-2020)
+                    </div>
+                    <div class="verticaldesc">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad atque officiis, omnis alias possimus illum beatae asperiores temporibus. Iure veniam quo reprehenderit voluptas.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="imagetop" src="pinterest.png">
+                    <div class="verticaltitle">
+                        JAVA DEVELOPER (2020-2023)
+                    </div>
+                    <div class="verticaldesc">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad atque officiis, omnis alias possimus illum beatae asperiores temporibus. Iure veniam quo reprehenderit voluptas.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footerfst">
+                <h3>Ganesha's Developer Portfolio</h3>
+            </div>
+            <div class="footersecond">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Service</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="footerthird">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Service</li>
+                    <li>Contact</li>
+
+                </ul>
+            </div>
+            <div class="footerfourth">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Service</li>
+                    <li>Contact</li>
+
+                </ul>
+            </div>
+        </div>
+        <div class="textcenter">
+            Copyright &#169; ganeshaportfolio.com | All rights reserved.
+        </div>
+
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Java developer', 'Web Designer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
